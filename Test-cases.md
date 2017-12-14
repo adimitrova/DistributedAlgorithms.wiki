@@ -9,3 +9,5 @@ Test cases:
 In the report explain:
 * how we keep track of the P and N values and how we access them (diff and index)
 * the IDK value we selected
+
+- Update the class diagram
